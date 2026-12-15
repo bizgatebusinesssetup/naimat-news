@@ -1,0 +1,52 @@
+# Pulls UAE news for the dashboard's News tab every 2 hours.
+# The result is force-pushed as a single file (news.json) to the `news-data`
+# branch, so it never touches `main` and never triggers a site redeploy.
+# Run it by hand any time from the repo's Actions tab -> "Update UAE news" -> Run workflow.
+name: Update UAE news
+
+on:
+  schedule:
+    - cron: '17 */2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-news
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Load previous news
+        run: |
+          if git fetch --depth=1 origin news-data 2>/dev/null; then
+            git show FETCH_HEAD:news.json > "$RUNNER_TEMP/news-prev.json" || echo '{}' > "$RUNNER_TEMP/news-prev.json"
+          else
+            echo '{}' > "$RUNNER_TEMP/news-prev.json"
+          fi
+
+      - name: Fetch news
+        run: node scripts/fetch-news.mjs "$RUNNER_TEMP/news-prev.json" "$RUNNER_TEMP/news.json"
+
+      - name: Publish to news-data branch
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/out" && cd "$RUNNER_TEMP/out"
+          git init -q -b news-data
+          cp "$RUNNER_TEMP/news.json" news.json
+          git add news.json
+          git -c user.name="github-actions[bot]" \
+              -c user.email="41898183+github-actions[bot]@users.noreply.github.com" \
+              commit -q -m "Update news $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -q -f "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" news-data
