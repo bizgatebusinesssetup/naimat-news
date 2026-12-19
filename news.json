@@ -1,0 +1,732 @@
+{
+ "updatedAt": "2026-12-19T07:59:32.690Z",
+ "sources": [
+  {
+   "name": "Gulf News",
+   "ok": true,
+   "stories": 2
+  },
+  {
+   "name": "The National",
+   "ok": true,
+   "stories": 21
+  },
+  {
+   "name": "Khaleej Times",
+   "ok": false,
+   "stories": 0
+  }
+ ],
+ "items": [
+  {
+   "id": "7479ao-37",
+   "title": "Weekend Digest: UAE weather, Etihad Rail’s Dune train, WhatsApp SIM rules and more",
+   "summary": "What a week it’s been! Hollywood magic rolled into Abu Dhabi’s desert, winter made its presence felt across the UAE, and Sachin Tendulkar’s property portfolio added another impressive number to his scoreboard.",
+   "url": "https://gulfnews.com/uae/weekend-digest-uae-weather-etihad-rails-dune-train-whatsapp-sim-rules-and-more-1.500789423",
+   "source": "Gulf News",
+   "category": "infrastructure",
+   "publishedAt": "2026-12-19T07:16:25.000Z",
+   "firstSeenAt": "2026-12-19T07:59:32.690Z"
+  },
+  {
+   "id": "1ux28ac-2n",
+   "title": "'Should I invest in a studio or a one-bedroom property unit in Dubai?'",
+   "summary": "I'm looking to invest in a small apartment in Dubai and can't decide whether to buy a studio or stretch my budget to a one-bedroom. Studios seem attractive because they cost less and the rental yields often look higher. However, I've heard that one-bedroom apartments are easier to rent and sell.",
+   "url": "https://www.thenationalnews.com/business/money/2026/12/18/dubai-property-buy-studio-one-bedroom/",
+   "source": "The National",
+   "category": "real-estate",
+   "publishedAt": "2026-12-18T17:47:00.000Z",
+   "firstSeenAt": "2026-12-18T22:06:05.157Z"
+  },
+  {
+   "id": "14x588k-33",
+   "title": "LEPAS unveils premium NEV lineup in Middle East with Dubai launch event",
+   "summary": "On November 18, 2026, LEPAS, Chery Auto’s Premium NEV brand, officially launched in the Middle East with a brand event in Dubai. Held under the theme “Elegance Unbound,” the event marked the first regional showcase of the brand’s full NEV lineup, featuring the LEPAS L8, LEPAS L6, and LEPAS L4.",
+   "url": "https://gulfnews.com/friday/lepas-unveils-premium-nev-lineup-in-middle-east-with-dubai-launch-event-1.500788992",
+   "source": "Gulf News",
+   "category": "tourism",
+   "publishedAt": "2026-12-18T15:19:39.000Z",
+   "firstSeenAt": "2026-12-18T16:19:01.478Z"
+  },
+  {
+   "id": "1t8pnb0-3c",
+   "title": "UAE: Dh1,000 fine, 16 black points for failing to stop after minor accidents",
+   "summary": "Motorists who fail to stop after causing a minor traffic accident face fines of up to Dh1,000, black points and vehicle impoundment, Ras Al Khaimah Police have warned. In a traffic awareness advisory, police outlined the penalties for the offence, which vary depending on the category of vehicle involved.",
+   "url": "https://gulfnews.com/uae/transport/uae-dh1000-fine-16-black-points-for-failing-to-stop-after-minor-accidents-1.500788970",
+   "source": "Gulf News",
+   "category": "infrastructure",
+   "publishedAt": "2026-12-18T15:07:49.000Z",
+   "firstSeenAt": "2026-12-18T16:19:01.478Z"
+  },
+  {
+   "id": "17eq1n0-2v",
+   "title": "WhiteBIT wins VARA licence, joins Dubai's crypto market",
+   "summary": "WhiteBIT, a global crypto exchange with 10 million users, has secured a licence from Dubai's Virtual Assets Regulatory Authority (VARA) to offer exchange services.",
+   "url": "https://gulfnews.com/business/markets/whitebit-wins-vara-licence-joins-dubais-crypto-market-1.500788860",
+   "source": "Gulf News",
+   "category": "economy",
+   "publishedAt": "2026-12-18T14:17:23.000Z",
+   "firstSeenAt": "2026-12-18T16:19:01.478Z"
+  },
+  {
+   "id": "1fn4aua-35",
+   "title": "How to buy, insure and transfer ownership of a used car through a single app in Abu Dhabi",
+   "summary": "Imagine browsing second-hand cars , checking their accident and ownership history, negotiating with the seller, arranging insurance and completing the purchase without having to switch between multiple apps or websites.",
+   "url": "https://gulfnews.com/living-in-uae/transport/abu-dhabi-tamm-marketplace-how-to-buy-and-sell-used-cars-1.500788875",
+   "source": "Gulf News",
+   "category": "infrastructure",
+   "publishedAt": "2026-12-18T13:56:15.000Z",
+   "firstSeenAt": "2026-12-18T16:19:01.478Z"
+  },
+  {
+   "id": "kbdasv-3v",
+   "title": "Dubai, Sharjah traffic alert: Diversion and partial closure on MBZ Road, Emirates Road exits this weekend",
+   "summary": "Motorists travelling between Dubai and Sharjah this weekend should expect traffic changes on two key routes, as roadworks and Etihad Rail infrastructure works get under way. The changes will affect traffic from late Friday until early Monday morning.",
+   "url": "https://gulfnews.com/uae/dubai-sharjah-traffic-alert-diversion-and-partial-closure-on-mbz-road-emirates-road-exits-this-weekend-1.500788863",
+   "source": "Gulf News",
+   "category": "infrastructure",
+   "publishedAt": "2026-12-18T13:39:30.000Z",
+   "firstSeenAt": "2026-12-18T16:19:01.478Z"
+  },
+  {
+   "id": "29f5nx-3l",
+   "title": "Slime, squishy toys, and batteries: What parents should check in children’s festive gifts",
+   "summary": "As families across the UAE enjoy the festive season, parents are being urged to take a closer look at the toys they gift children. While colourful, entertaining, and educational gifts may appear harmless, some can pose serious health risks, especially for toddlers and children under three.",
+   "url": "https://gulfnews.com/uae/health/slime-squishy-toys-and-batteries-what-parents-should-check-in-childrens-festive-gifts-1.500788775",
+   "source": "Gulf News",
+   "category": "health",
+   "publishedAt": "2026-12-18T13:00:15.000Z",
+   "firstSeenAt": "2026-12-18T16:19:01.478Z"
+  },
+  {
+   "id": "wbdc3n-3i",
+   "title": "3,000 new road signs, no speed buffer: What Dubai motorists need to know",
+   "summary": "Dubai is set to replace around 3,000 traffic signs across more than 20 roads as part of a major overhaul of the emirate’s speed management system, which will eliminate the longstanding 20km/h speed buffer from March 1, 2027.",
+   "url": "https://gulfnews.com/living-in-uae/transport/3000-new-road-signs-no-speed-buffer-what-dubai-motorists-need-to-know-1.500788793",
+   "source": "Gulf News",
+   "category": "infrastructure",
+   "publishedAt": "2026-12-18T12:48:56.000Z",
+   "firstSeenAt": "2026-12-18T16:19:01.478Z"
+  },
+  {
+   "id": "lr6iwm-3u",
+   "title": "Dubai speed buffer removal: Motorists face Dh300 fines for exceeding posted limits",
+   "summary": "Dubai’s Roads and Transport Authority (RTA) and Dubai Police have confirmed that speeding fines will remain unchanged when the emirate abolishes its 20km/h speed buffer on March 1, 2027, under a new speed management system.",
+   "url": "https://gulfnews.com/living-in-uae/transport/dubai-speed-buffer-removal-motorists-face-dh300-fines-for-exceeding-posted-limits-1.500788770",
+   "source": "Gulf News",
+   "category": "infrastructure",
+   "publishedAt": "2026-12-18T12:45:09.000Z",
+   "firstSeenAt": "2026-12-18T16:19:01.478Z"
+  },
+  {
+   "id": "1o2jcln-3v",
+   "title": "Dubai clarifies 100km/h speed limit applies only to commercial delivery motorcycles",
+   "summary": "Dubai’s Roads and Transport Authority (RTA) and Dubai Police have clarified that the 100km/h speed limit for delivery motorcycles applies exclusively to commercial motorcycles fitted with rear-mounted delivery boxes and does not extend to motorcycles used for personal purposes.",
+   "url": "https://gulfnews.com/living-in-uae/transport/dubai-clarifies-100kmh-speed-limit-applies-only-to-commercial-delivery-motorcycles-1.500788747",
+   "source": "Gulf News",
+   "category": "infrastructure",
+   "publishedAt": "2026-12-18T12:17:16.000Z",
+   "firstSeenAt": "2026-12-18T16:19:01.478Z"
+  },
+  {
+   "id": "1wyf9su-3r",
+   "title": "Adnoc and Comera expand financing programme to support UAE industrial growth",
+   "summary": "Adnoc and a unit of Comera Financial Holding have signed an agreement to expand its purchase order financing programme for UAE-based suppliers and small and medium enterprises.",
+   "url": "https://www.thenationalnews.com/business/energy/2026/12/18/adnoc-and-comera-expand-financing-programme-to-support-uae-industrial-growth/",
+   "source": "The National",
+   "category": "economy",
+   "publishedAt": "2026-12-18T11:45:14.000Z",
+   "firstSeenAt": "2026-12-18T16:19:01.478Z"
+  },
+  {
+   "id": "67qguk-3d",
+   "title": "Dubai RTA to auction 60 distinctive number plates on December 26",
+   "summary": "Dubai’s Roads and Transport Authority (RTA) will offer 60 distinctive vehicle number plates at its 122nd open auction on Saturday, December 26, 2026, giving motorists the opportunity to bid on a selection of two-, three-, four- and five-digit numbers.",
+   "url": "https://gulfnews.com/living-in-uae/transport/dubai-rta-to-auction-60-distinctive-number-plates-on-december-26-1.500788343",
+   "source": "Gulf News",
+   "category": "infrastructure",
+   "publishedAt": "2026-12-18T08:01:52.000Z",
+   "firstSeenAt": "2026-12-18T08:24:20.272Z"
+  },
+  {
+   "id": "18dw0u4-3k",
+   "title": "Turkish hair-transplant rules set two December deadlines for UAE patients",
+   "summary": "UAE residents considering hair-transplant procedures in Türkiye should be aware of two regulatory deadlines falling on 31 December 2026. The requirements concern healthcare professionals working in hair-transplant units and facilities treating international patients.",
+   "url": "https://gulfnews.com/friday/friday-partner/turkish-hair-transplant-rules-set-two-december-deadlines-for-uae-patients-1.500788290",
+   "source": "Gulf News",
+   "category": "health",
+   "publishedAt": "2026-12-18T07:11:01.000Z",
+   "firstSeenAt": "2026-12-18T08:24:20.272Z"
+  },
+  {
+   "id": "p3vkth-3q",
+   "title": "Dubai sets 130kph limit on Sheikh Zayed Road as part of scrapping speed buffer",
+   "summary": "Dubai will set a new 130kph speed limit on Sheikh Zayed Road from March 1 under a major safety drive aimed at cutting accident rates and saving lives.",
+   "url": "https://www.thenationalnews.com/news/uae/2026/12/18/speed-limit-of-130kph-on-sheikh-zayed-road-dubai-to-update-rules-as-buffer-removed/",
+   "source": "The National",
+   "category": "infrastructure",
+   "publishedAt": "2026-12-18T07:08:13.000Z",
+   "firstSeenAt": "2026-12-18T08:24:20.272Z"
+  },
+  {
+   "id": "12rd5i6-3k",
+   "title": "UAE fintech Fuze Finance secures Central Bank approval to expand into payments",
+   "summary": "Fuze Finance today announced approval from the Central Bank of the UAE to operate under Retail Payment Services Category III and in-principle approval from the Dubai Financial Services Authority for money services.",
+   "url": "https://gulfnews.com/business/banking/uae-fintech-fuze-finance-secures-central-bank-approval-to-expand-into-payments-1.500788245",
+   "source": "Gulf News",
+   "category": "economy",
+   "publishedAt": "2026-12-18T06:25:11.000Z",
+   "firstSeenAt": "2026-12-18T08:24:20.272Z"
+  },
+  {
+   "id": "1xo7p0n-3s",
+   "title": "Inside Dubai’s Burj Khalifa NYE 2027 spectacle: 200,000 crystals, 13,000 LEDs and a floating stage",
+   "summary": "200,000 crystals, 13,000 LED lights and 100 performers – Dubai is pulling out all the stops for its New Year’s Eve 2027 celebrations. Burj Lake will be transformed into a giant stage for a spectacular show beneath the iconic Burj Khalifa, as Downtown Dubai prepares to welcome the new year.",
+   "url": "https://gulfnews.com/uae/dubai/inside-dubais-burj-khalifa-nye-2027-spectacle-200000-crystals-13000-leds-and-a-floating-stage-1.500788211",
+   "source": "Gulf News",
+   "category": "tourism",
+   "publishedAt": "2026-12-18T06:15:03.000Z",
+   "firstSeenAt": "2026-12-18T08:24:20.272Z"
+  },
+  {
+   "id": "1tgzk93-3a",
+   "title": "Abu Dhabi Islamic Bank shares to begin trading on ADX on December 18",
+   "summary": "Abu Dhabi Islamic Bank (ADIB), a leading Islamic financial institution, has announced that its new shares issued as part of its Dh1.75 billion rights issue will commence trading on the Abu Dhabi Securities Exchange (ADX) tomorrow, Friday, 18 December 2026, following receipt of the necessary regulatory approvalsfrom…",
+   "url": "https://gulfnews.com/business/banking/abu-dhabi-islamic-bank-shares-to-begin-trading-on-adx-on-december-18-1.500787723",
+   "source": "Gulf News",
+   "category": "economy",
+   "publishedAt": "2026-12-17T14:54:44.000Z",
+   "firstSeenAt": "2026-12-17T16:39:17.624Z"
+  },
+  {
+   "id": "lm2jqj-3p",
+   "title": "ADIB shares from Dh1.75bn rights issue expected to start trading on Friday",
+   "summary": "Abu Dhabi Islamic Bank on Thursday said new shares from its Dh1.75 billion ($476.5 million) rights issue are expected to start trading on Friday, as part of its long-term growth strategy. The shares will trade on the Abu Dhabi Securities Exchange .",
+   "url": "https://www.thenationalnews.com/business/banking/2026/12/17/adib-shares-from-dh175bn-rights-issue-expected-to-begin-trading-on-friday/",
+   "source": "The National",
+   "category": "economy",
+   "publishedAt": "2026-12-17T14:32:25.000Z",
+   "firstSeenAt": "2026-12-17T16:39:17.624Z"
+  },
+  {
+   "id": "1u6lb6b-38",
+   "title": "Dubai proposes 75% cut in minimum capital for some investment firms",
+   "summary": "Investment firms operating in the Dubai International Financial Centre (DIFC) could soon be required to set aside significantly less capital under regulatory changes proposed by the Dubai Financial Services Authority (DFSA).",
+   "url": "https://gulfnews.com/business/markets/dubai-proposes-75-cut-in-minimum-capital-for-some-investment-firms-1.500787692",
+   "source": "Gulf News",
+   "category": "economy",
+   "publishedAt": "2026-12-17T14:25:48.000Z",
+   "firstSeenAt": "2026-12-17T16:39:17.624Z"
+  },
+  {
+   "id": "pns5s7-3m",
+   "title": "Football giants' crypto partner WhiteBIT wins licence to operate in Dubai",
+   "summary": "Cryptocurrency exchange WhiteBIT has secured a licence from Dubai authorities to launch a trading platform in the emirate and plans to consolidate a bulk of its international business in the UAE, its founder has said.",
+   "url": "https://www.thenationalnews.com/business/money/2026/12/17/football-giants-crypto-partner-whitebit-wins-licence-to-operate-in-dubai/",
+   "source": "The National",
+   "category": "economy",
+   "publishedAt": "2026-12-17T12:59:00.000Z",
+   "firstSeenAt": "2026-12-17T16:39:17.624Z"
+  },
+  {
+   "id": "14lx5eh-32",
+   "title": "Dubai ranked world’s cleanest city for seventh consecutive year",
+   "summary": "Dubai has retained its position as the world’s cleanest city for the seventh consecutive year, according to the Global Power City Index (GPCI) issued by Japan’s Mori Memorial Foundation, Sheikh Hamdan bin Mohammed bin Rashid Al Maktoum, Crown Prince of Dubai, Deputy Prime Minister and Minister of Defence of the UAE,…",
+   "url": "https://gulfnews.com/uae/government/dubai-ranked-worlds-cleanest-city-for-seventh-consecutive-year-1.500787471",
+   "source": "Gulf News",
+   "category": "quality-of-life",
+   "publishedAt": "2026-12-17T12:28:52.000Z",
+   "firstSeenAt": "2026-12-17T16:39:17.624Z"
+  },
+  {
+   "id": "1mr61nl-4f",
+   "title": "Binance strengthens its UAE footprint with significant workforce growth and the signing of an MoU with 3ERA",
+   "summary": "Global financial platform Binance has reinforced its long-term commitment to the UAE and signed a major deal in a year that has seen a 10 per cent boost to its team.",
+   "url": "https://www.thenationalnews.com/in-focus/2026/12/17/binance-strengthens-its-uae-footprint-with-significant-workforce-growth-and-the-signing-of-an-mou-with-3era/",
+   "source": "The National",
+   "category": "economy",
+   "publishedAt": "2026-12-17T11:41:30.000Z",
+   "firstSeenAt": "2026-12-17T16:39:17.624Z"
+  },
+  {
+   "id": "ta2n2f-3t",
+   "title": "Khazna secures $1.33bn funding for Ajman and Abu Dhabi data centres in AI push",
+   "summary": "Abu Dhabi's Khazna Data Centres has secured funding facilities worth about Dh4.9 billion ($1.33 billion), the bulk of which will be earmarked for its major development in Ajman.",
+   "url": "https://www.thenationalnews.com/future/technology/2026/12/17/khazna-secures-133bn-funding-for-ajman-and-abu-dhabi-data-centres-in-ai-push/",
+   "source": "The National",
+   "category": "technology",
+   "publishedAt": "2026-12-17T11:13:54.000Z",
+   "firstSeenAt": "2026-12-17T16:39:17.624Z"
+  },
+  {
+   "id": "1iy9qys-3b",
+   "title": "New health policy will prioritise needs of people with disabilities",
+   "summary": "The health needs of people with disabilities will be prioritised under a new government policy to improve access to high-quality care. A national policy launched by the Ministry of Health and Prevention will unite care for People of Determination and respond to their specific needs throughout every stage of life.",
+   "url": "https://www.thenationalnews.com/news/uae/2026/12/17/new-health-policy-will-prioritise-needs-of-people-with-disabilities/",
+   "source": "The National",
+   "category": "health",
+   "publishedAt": "2026-12-17T10:16:05.000Z",
+   "firstSeenAt": "2026-12-17T16:39:17.624Z"
+  },
+  {
+   "id": "obnbd2-31",
+   "title": "Dubai's Global Village to host daily drone shows through January 4",
+   "summary": "Global Village will light up the night sky with a series of drone shows from December 17 to January 4, featuring a special Marvel-themed display , festive scenes and New Year celebrations.",
+   "url": "https://gulfnews.com/uae/people/dubais-global-village-to-host-daily-drone-shows-through-january-4-1.500787083",
+   "source": "Gulf News",
+   "category": "tourism",
+   "publishedAt": "2026-12-17T08:08:22.000Z",
+   "firstSeenAt": "2026-12-17T08:31:28.536Z"
+  },
+  {
+   "id": "1xhj7s3-38",
+   "title": "Dubai to use drones to deliver urgent medical supplies between hospitals",
+   "summary": "Dubai is set to introduce a drone-based medical delivery network to expedite the transport of urgent medical supplies between healthcare facilities.",
+   "url": "https://gulfnews.com/uae/health/dubai-to-use-drones-to-deliver-urgent-medical-supplies-between-hospitals-1.500787025",
+   "source": "Gulf News",
+   "category": "health",
+   "publishedAt": "2026-12-17T07:28:34.000Z",
+   "firstSeenAt": "2026-12-17T08:31:28.536Z"
+  },
+  {
+   "id": "4g65s9-3l",
+   "title": "Abu Dhabi businesses can now activate bank accounts within minutes through TAMM",
+   "summary": "The Abu Dhabi Department of Economic Development (ADDED) has partnered with Abu Dhabi Commercial Bank (ADCB) to enable businesses to activate their accounts within minutes of the bank receiving a complete application through TAMM, allowing them to fund their accounts and initiate payments once activated.",
+   "url": "https://gulfnews.com/business/banking/abu-dhabi-businesses-can-now-activate-bank-accounts-within-minutes-through-tamm-1.500786982",
+   "source": "Gulf News",
+   "category": "economy",
+   "publishedAt": "2026-12-17T06:54:03.000Z",
+   "firstSeenAt": "2026-12-17T08:31:28.536Z"
+  },
+  {
+   "id": "1ayxcib-3a",
+   "title": "Market volatility bringing in new customers, says Wio chief",
+   "summary": "Increased market volatility this year – including in cryptocurrencies , equities and gold – has brought new customers to the investment division of UAE digital bank Wio , its chief executive has said.",
+   "url": "https://www.thenationalnews.com/business/banking/2026/12/17/market-volatility-bringing-in-new-customers-says-wio-chief/",
+   "source": "The National",
+   "category": "economy",
+   "publishedAt": "2026-12-17T03:00:00.000Z",
+   "firstSeenAt": "2026-12-17T08:31:28.536Z"
+  },
+  {
+   "id": "1jpubjc-3q",
+   "title": "UAE participation in G20 highlights role as 'trusted economic partner', official says",
+   "summary": "A key member of the UAE's G20 delegation has hailed the country's role in the global gathering as a prime example of its standing as a \"trusted economic partner\".",
+   "url": "https://www.thenationalnews.com/news/uae/2026/12/16/uae-participation-in-g20-highlights-role-as-trusted-economic-partner-official-says/",
+   "source": "The National",
+   "category": "economy",
+   "publishedAt": "2026-12-16T17:47:55.000Z",
+   "firstSeenAt": "2026-12-16T18:58:33.257Z"
+  },
+  {
+   "id": "1bv0j3q-2s",
+   "title": "Global Village to light up Dubai skies with Avengers drone show",
+   "summary": "Marvel fans in Dubai can watch the Avengers take over the night sky, as Global Village teams up with Roxy Cinemas for a drone show inspired by Avengers: Doomsday . The display begins at 9pm on Thursday 17 December.",
+   "url": "https://gulfnews.com/uae/global-village-to-light-up-dubai-skies-with-avengers-drone-show-1.500786359",
+   "source": "Gulf News",
+   "category": "tourism",
+   "publishedAt": "2026-12-16T16:37:16.000Z",
+   "firstSeenAt": "2026-12-16T18:58:33.257Z"
+  },
+  {
+   "id": "y346oq-3b",
+   "title": "Tecom Group announces Dh1bn investment to expand Dubai Science Park",
+   "summary": "Tecom Group , the owner and operator of 10 specialised business districts in Dubai, is investing about Dh1 billion ($270 million) to expand Dubai Science Park as demand for premium commercial property in the emirate continues to grow.",
+   "url": "https://www.thenationalnews.com/business/2026/12/16/tecom-group-announces-dh1bn-investment-to-expand-dubai-science-park/",
+   "source": "The National",
+   "category": "quality-of-life",
+   "publishedAt": "2026-12-16T11:24:02.000Z",
+   "firstSeenAt": "2026-12-16T18:58:33.257Z"
+  },
+  {
+   "id": "11vw57e-3e",
+   "title": "Etihad Rail train transformed into giant sandworm to mark Dune release",
+   "summary": "An Etihad Rail passenger train has been transformed into a giant sandworm in a striking celebration of the latest Dune blockbuster filmed in the UAE.",
+   "url": "https://www.thenationalnews.com/news/uae/2026/12/16/etihad-rail-train-transformed-into-giant-sandworm-to-mark-dune-release/",
+   "source": "The National",
+   "category": "infrastructure",
+   "publishedAt": "2026-12-16T08:02:48.000Z",
+   "firstSeenAt": "2026-12-16T18:58:33.257Z"
+  },
+  {
+   "id": "pik479-35",
+   "title": "UAE among top five global foreign investors in past two years",
+   "summary": "The UAE has remained among the world’s top five capital exporters for the past two years, the only Middle Eastern country in the league, according to a new capital-tracking index.",
+   "url": "https://www.thenationalnews.com/business/2026/12/16/uae-among-top-five-global-foreign-investors-in-past-two-years/",
+   "source": "The National",
+   "category": "economy",
+   "publishedAt": "2026-12-16T08:00:27.000Z",
+   "firstSeenAt": "2026-12-16T18:58:33.257Z"
+  },
+  {
+   "id": "1ofnpef-3b",
+   "title": "Dubai launches mobile innovation lab to bring AI learning to communities",
+   "summary": "Brainy n Bright inaugurated InnoVan, which it describes as the UAE’s first mobile innovation lab, at GEMS Cambridge International School, Dubai (CIS). The initiative aims to make artificial intelligence (AI) and emerging technologies more accessible across the country.",
+   "url": "https://gulfnews.com/uae/education/dubai-launches-mobile-innovation-lab-to-bring-ai-learning-to-communities-1.500785626",
+   "source": "Gulf News",
+   "category": "education",
+   "publishedAt": "2026-12-16T06:42:15.000Z",
+   "firstSeenAt": "2026-12-16T06:59:41.118Z"
+  },
+  {
+   "id": "1p17im7-2o",
+   "title": "TECOM invests nearly Dh1 billion in Dubai Science Park",
+   "summary": "TECOM Group will invest about Dh1 billion to expand Dubai Science Park, the company announced on December 16. The plan adds land, two Grade-A office buildings and a laboratory complex. TECOM says that science companies have been asking for more commercial space than the park can supply. Occupancy explains the move.",
+   "url": "https://gulfnews.com/business/tecom-invests-nearly-dh1-billion-in-dubai-science-park-1.500785576",
+   "source": "Gulf News",
+   "category": "quality-of-life",
+   "publishedAt": "2026-12-16T06:23:31.000Z",
+   "firstSeenAt": "2026-12-16T06:59:41.118Z"
+  },
+  {
+   "id": "1pffax6-2n",
+   "title": "Changing the conversation around obesity in the UAE",
+   "summary": "When it comes to managing weight, the advice often sounds straightforward: eat less, exercise more and try harder. It's a familiar message, but one that overlooks the reality of living with obesity. For UAE radio host and entrepreneur Kris Fade, these assumptions strike a personal chord.",
+   "url": "https://gulfnews.com/uae/health/changing-the-conversation-around-obesity-in-the-uae-1.500783159",
+   "source": "Gulf News",
+   "category": "health",
+   "publishedAt": "2026-12-16T06:14:56.000Z",
+   "firstSeenAt": "2026-12-16T06:59:41.118Z"
+  },
+  {
+   "id": "8yn7mr-2w",
+   "title": "AD Ports delists from ADX after L'imad completes buyout",
+   "summary": "AD Ports Group has delisted its shares from the Abu Dhabi Securities Exchange (ADX), effective December 16, the company confirmed. The move follows the compulsory acquisition of all remaining shares by Abu Dhabi Developmental Holding Company (ADQ), a wholly owned subsidiary of Abu Dhabi sovereign investor L'imad.",
+   "url": "https://gulfnews.com/business/markets/ad-ports-delists-from-adx-after-limad-completes-buyout-1.500785488",
+   "source": "Gulf News",
+   "category": "economy",
+   "publishedAt": "2026-12-16T04:29:16.000Z",
+   "firstSeenAt": "2026-12-16T06:59:41.118Z"
+  },
+  {
+   "id": "v0t3uf-31",
+   "title": "AD Ports delists from ADX after L'imad acquisition",
+   "summary": "AD Ports Group , the Abu Dhabi-based global ports and free zones operator, has delisted its shares from the Abu Dhabi Securities Exchange effective December 16, the company has confirmed.",
+   "url": "https://www.thenationalnews.com/business/markets/2026/12/16/ad-ports-delists-from-adx-after-limad-acquisition/",
+   "source": "The National",
+   "category": "economy",
+   "publishedAt": "2026-12-16T03:36:17.000Z",
+   "firstSeenAt": "2026-12-16T06:59:41.118Z"
+  },
+  {
+   "id": "1mff5mx-33",
+   "title": "AI fuels counterfeit trade as Dubai calls for stronger IP protection",
+   "summary": "Artificial intelligence is giving counterfeiters new ways to produce and sell fake goods, raising concerns over the growing scale of intellectual property crimes and prompting calls for stronger enforcement and international cooperation.",
+   "url": "https://gulfnews.com/uae/dubai/ai-fuels-counterfeit-trade-as-dubai-calls-for-stronger-ip-protection-1.500785316",
+   "source": "Gulf News",
+   "category": "technology",
+   "publishedAt": "2026-12-16T03:00:27.000Z",
+   "firstSeenAt": "2026-12-16T06:59:41.118Z"
+  },
+  {
+   "id": "d7os88-34",
+   "title": "UN recognises UAE's Shees among best tourism villages of 2026",
+   "summary": "Shees, nestled in Sharjah's Hajar Mountains, has been named as one of the world's best tourism villages of the year. The community, with fewer than 200 residents, is the latest UAE village to be recognised by UN Tourism, following Masfout in 2025.",
+   "url": "https://www.thenationalnews.com/news/uae/2026/12/16/un-recognises-uaes-shees-among-best-tourism-villages-of-2026/",
+   "source": "The National",
+   "category": "tourism",
+   "publishedAt": "2026-12-16T02:00:01.000Z",
+   "firstSeenAt": "2026-12-16T06:59:41.118Z"
+  },
+  {
+   "id": "rsyc1o-3x",
+   "title": "Heart hospital backed by Mohammed bin Rashid Al Maktoum Global Initiatives opens in Cairo",
+   "summary": "A major heart hospital has opened in Egypt after a Dh320 million ($87.1 million) contribution from Mohammed bin Rashid Al Maktoum Global Initiatives.",
+   "url": "https://www.thenationalnews.com/news/uae/2026/12/16/heart-hospital-backed-by-mohammed-bin-rashid-al-maktoum-global-initiatives-opens-in-cairo/",
+   "source": "The National",
+   "category": "health",
+   "publishedAt": "2026-12-16T02:00:01.000Z",
+   "firstSeenAt": "2026-12-16T06:59:41.118Z"
+  },
+  {
+   "id": "1ew8nn5-3g",
+   "title": "Emirati minister says business world 'can count on UAE' as non-oil trade nears Dh3 trillion",
+   "summary": "A minister at the heart of the UAE's G20 participation said businesses can count on the country to remain \"open and competitive\" after non-oil trade approached Dh3 trillion ($817 billion) in the first nine months of the year.",
+   "url": "https://www.thenationalnews.com/news/uae/2026/12/15/uae-has-concluded-more-than-40-cepas-as-non-oil-trade-nears-dh3-trillion/",
+   "source": "The National",
+   "category": "economy",
+   "publishedAt": "2026-12-15T22:52:17.000Z",
+   "firstSeenAt": "2026-12-16T06:59:41.118Z"
+  },
+  {
+   "id": "njenrl-3k",
+   "title": "UAE's CNTXT AI signs deal with Jordan targeting $500m in value",
+   "summary": "Abu Dhabi's CNTXT AI has signed an agreement with two Jordanian entities that aims to develop the kingdom's artificial intelligence workforce and generate more than $500 million in economic value.",
+   "url": "https://www.thenationalnews.com/future/technology/2026/12/15/uaes-cntxt-ai-signs-jordan-physical-ai-deal-targeting-500m-in-value/",
+   "source": "The National",
+   "category": "technology",
+   "publishedAt": "2026-12-15T15:51:24.000Z",
+   "firstSeenAt": "2026-12-16T06:59:41.118Z"
+  },
+  {
+   "id": "1luk2o-3o",
+   "title": "Gulf Print & Pack 2027 to showcase innovations in digital printing and sustainable packaging",
+   "summary": "Gulf Print & Pack 2027 returns to Dubai World Trade Centre from January 12 -14, 2027, bringing together the technologies, partnerships, and market insights shaping the future of the Middle East and North Africa’s print and packaging industries.",
+   "url": "https://gulfnews.com/business/gulf-print-pack-2027-to-showcase-innovations-in-digital-printing-and-sustainable-packaging-1.500779920",
+   "source": "Gulf News",
+   "category": "technology",
+   "publishedAt": "2026-12-15T13:14:43.000Z",
+   "firstSeenAt": "2026-12-15T13:52:31.200Z"
+  },
+  {
+   "id": "cypwho-3q",
+   "title": "From Baku to Abu Dhabi: How a cooking club became a therapy and a bridge for expat women",
+   "summary": "It is ten in the morning and the kitchen in a villa near Corniche in Abu Dhabi is already loud. Aprons are tied, herbs are being chopped, and somebody is switching between Azeri and Russian mid-sentence.",
+   "url": "https://gulfnews.com/uae/abu-dhabi/from-baku-to-abu-dhabi-how-a-cooking-club-became-a-therapy-and-a-bridge-for-expat-women-1.500784416",
+   "source": "Gulf News",
+   "category": "infrastructure",
+   "publishedAt": "2026-12-15T13:14:32.000Z",
+   "firstSeenAt": "2026-12-15T13:52:31.200Z"
+  },
+  {
+   "id": "ffyj3w-38",
+   "title": "SHUAA Capital explores blockchain-based investment products in UAE",
+   "summary": "SHUAA Capital has signed an agreement with Finstreet, ADI and DDSC to explore the development and distribution of blockchain-based investment products for institutional and qualified investors, including Sharia-compliant offerings.",
+   "url": "https://gulfnews.com/business/markets/shuaa-capital-explores-blockchain-based-investment-products-in-uae-1.500784799",
+   "source": "Gulf News",
+   "category": "economy",
+   "publishedAt": "2026-12-15T13:08:30.000Z",
+   "firstSeenAt": "2026-12-15T13:52:31.200Z"
+  },
+  {
+   "id": "nq7atj-3j",
+   "title": "SANZEN awards Dh1.4 billion construction deal for Sharjah residential project",
+   "summary": "UAE real estate developer SANZEN has awarded a Dh1.4 billion construction contract to A&M International for Sukoon, a residential community spanning 3.3 million square feet in Sharjah. The agreement, signed on Monday at SANZEN’s Dubai headquarters, forms part of the developer’s long-term expansion plans in Sharjah.",
+   "url": "https://gulfnews.com/business/property/sanzen-awards-dh14-billion-construction-deal-for-sharjah-residential-project-1.500784794",
+   "source": "Gulf News",
+   "category": "real-estate",
+   "publishedAt": "2026-12-15T13:04:44.000Z",
+   "firstSeenAt": "2026-12-15T13:52:31.200Z"
+  },
+  {
+   "id": "c3yxl4-37",
+   "title": "Sheikh Khaled meets Emirati students in Miami before G20 summit",
+   "summary": "Emiratis studying in Florida spoke of their pride in representing their country abroad after meeting Sheikh Khaled bin Mohamed , Crown Prince of Abu Dhabi.",
+   "url": "https://www.thenationalnews.com/news/uae/2026/12/15/sheikh-khaled-meets-emirati-students-in-miami-before-g20-summit/",
+   "source": "The National",
+   "category": "education",
+   "publishedAt": "2026-12-15T12:56:17.000Z",
+   "firstSeenAt": "2026-12-15T13:52:31.200Z"
+  },
+  {
+   "id": "wusaa2-3n",
+   "title": "Dubai health update: Can the flu vaccine give you influenza? Do antibiotics treat the flu?",
+   "summary": "Winter has arrived in the UAE, temperatures have dropped and residents are making the most of the outdoor season. From camping trips and picnics to family outings, shopping at packed malls for Dubai Shopping Festival (DSF) deals and holiday travel, there is plenty happening across the country.",
+   "url": "https://gulfnews.com/uae/health/dubai-health-update-can-the-flu-vaccine-give-you-influenza-do-antibiotics-treat-the-flu-1.500784703",
+   "source": "Gulf News",
+   "category": "health",
+   "publishedAt": "2026-12-15T12:26:48.000Z",
+   "firstSeenAt": "2026-12-15T13:52:31.200Z"
+  },
+  {
+   "id": "5muut0-45",
+   "title": "Inside Dubai’s air taxi vertiport: Why passengers will be weighed before boarding, and what to expect",
+   "summary": "Before you board one of Dubai's flying taxis, you will need to step onto a weighing scale. The catch? You might not even realise you are standing on one.",
+   "url": "https://gulfnews.com/business/aviation/inside-dubais-air-taxi-vertiport-why-passengers-will-be-weighed-before-boarding-and-what-to-expect-1.500784608",
+   "source": "Gulf News",
+   "category": "infrastructure",
+   "publishedAt": "2026-12-15T11:56:36.000Z",
+   "firstSeenAt": "2026-12-15T13:52:31.200Z"
+  },
+  {
+   "id": "12hcpzk-2w",
+   "title": "Palm Springs phase 2: Nakheel unveils Aliso townhouses",
+   "summary": "Nakheel announced the second phase of Palm Springs on December 15, adding a new collection of Aliso townhouses to its community beside Palm Jebel Ali. The new phase will have three and four bedrooms units. And each townhouse will have a private garden and large windows. .",
+   "url": "https://gulfnews.com/business/property/palm-springs-phase-2-nakheel-unveils-aliso-townhouses-1.500784602",
+   "source": "Gulf News",
+   "category": "real-estate",
+   "publishedAt": "2026-12-15T11:44:24.000Z",
+   "firstSeenAt": "2026-12-15T13:52:31.200Z"
+  },
+  {
+   "id": "ub0q2w-3b",
+   "title": "International educator’s UAE schools visit puts focus on green learning",
+   "summary": "School gardens, hydroponics, and environmental projects took centre stage at three UAE schools during a visit by an internationally recognised educator, highlighting how practical activities can help children understand sustainability beyond the classroom.",
+   "url": "https://gulfnews.com/uae/environment/international-educators-uae-schools-visit-puts-focus-on-green-learning-1.500784521",
+   "source": "Gulf News",
+   "category": "quality-of-life",
+   "publishedAt": "2026-12-15T11:43:36.000Z",
+   "firstSeenAt": "2026-12-15T13:52:31.200Z"
+  },
+  {
+   "id": "9xgb22-34",
+   "title": "Ski Dubai, Dubai Safari Park: Winter Camps 2026 that the kids will love",
+   "summary": "School's out and the kids are home for three whole weeks. If finding them something fun to do is on your list of must-happens, you’ve clicked on the right page.",
+   "url": "https://gulfnews.com/lifestyle/ski-dubai-dubai-safari-park-winter-camps-2026-that-the-kids-will-love-1.500782807",
+   "source": "Gulf News",
+   "category": "quality-of-life",
+   "publishedAt": "2026-12-15T10:40:09.000Z",
+   "firstSeenAt": "2026-12-15T13:52:31.200Z"
+  },
+  {
+   "id": "1ykf1j7-3b",
+   "title": "UAE-based AI firm to engage up to 60,000 Jordanian workers in $500 million deal",
+   "summary": "Up to 60,000 industrial workers in Jordan could earn extra income by helping train robots, under a deal signed by Abu Dhabi-based artificial intelligence company CNTXT AI.",
+   "url": "https://gulfnews.com/business/uae-based-ai-firm-to-engage-up-to-60000-jordanian-workers-in-500-million-deal-1.500784502",
+   "source": "Gulf News",
+   "category": "technology",
+   "publishedAt": "2026-12-15T10:33:09.000Z",
+   "firstSeenAt": "2026-12-15T13:52:31.200Z"
+  },
+  {
+   "id": "1k898g3-4g",
+   "title": "Study of ancient Sharjah site unearths evidence of Stone Age skull surgery",
+   "summary": "An archaeological study of human remains at an ancient burial site in Sharjah has discovered remarkable evidence of medical care dating back thousands of years – including Stone Age skull surgery.",
+   "url": "https://www.thenationalnews.com/news/uae/2026/12/15/study-of-ancient-sharjah-site-unearths-evidence-of-stone-age-skull-surgeries-as-early-medical-systems-formed/",
+   "source": "The National",
+   "category": "health",
+   "publishedAt": "2026-12-15T06:02:35.000Z",
+   "firstSeenAt": "2026-12-15T13:52:31.200Z"
+  },
+  {
+   "id": "719yxp-3l",
+   "title": "New Year 2027 fireworks in the UAE: Where to watch displays in Dubai, Abu Dhabi and beyond",
+   "summary": "The UAE is preparing to welcome 2027 with spectacular firework displays, drone shows and celebrations across the country. From dazzling midnight spectacles to live concerts and family-friendly festivities, there will be plenty of ways to ring in the new year.",
+   "url": "https://www.thenationalnews.com/lifestyle/things-to-do/2026/12/07/dubai-fireworks-2027-abu-dhabi-nye-uae-locations-where-to-watch/",
+   "source": "The National",
+   "category": "tourism",
+   "publishedAt": "2026-12-15T06:02:34.000Z",
+   "firstSeenAt": "2026-12-15T13:52:31.200Z"
+  },
+  {
+   "id": "1g9dfpq-3g",
+   "title": "UAE-Azerbaijan Cepa is bearing fruit, Baku's Economy Minister says",
+   "summary": "The UAE 's Comprehensive Economic Partnership Agreement with Azerbaijan is supporting co-operation between Abu Dhabi and Baku, the Central Asian country's Economy Minister told The National on Monday. The UAE's Cepa with Azerbaijan was signed in July 2025 and entered into force in April.",
+   "url": "https://www.thenationalnews.com/business/economy/2026/12/14/uae-azerbaijan-cepa-is-bearing-fruit-bakus-economy-minister-says/",
+   "source": "The National",
+   "category": "economy",
+   "publishedAt": "2026-12-14T21:51:58.000Z",
+   "firstSeenAt": "2026-12-15T13:52:31.200Z"
+  },
+  {
+   "id": "6aelm3-3s",
+   "title": "Sheikh Khaled tells G20 economic growth is founded on trust, openness and partnership",
+   "summary": "Sheikh Khaled bin Mohamed, Crown Prince of Abu Dhabi, told world leaders at the G20 summit in Miami on Monday that the UAE believes economic growth is founded on trust, openness and partnership.",
+   "url": "https://www.thenationalnews.com/news/uae/2026/12/14/sheikh-khaled-tells-g20-economic-growth-is-founded-on-trust-openness-and-partnership/",
+   "source": "The National",
+   "category": "economy",
+   "publishedAt": "2026-12-14T20:01:48.000Z",
+   "firstSeenAt": "2026-12-15T13:52:31.200Z"
+  },
+  {
+   "id": "1vhva0y-3x",
+   "title": "UAE's $1.4 trillion US investment deal has exceeded first-year targets, says Yousef Al Otaiba",
+   "summary": "The UAE's $1.4 trillion investment and economic framework with the US has exceeded its first-year targets, the UAE's ambassador to Washington, Yousef Al Otaiba, has told The National.",
+   "url": "https://www.thenationalnews.com/news/uae/2026/12/14/uaes-14-trillion-us-investment-deal-has-exceeded-first-year-targets-says-yousef-al-otaiba/",
+   "source": "The National",
+   "category": "economy",
+   "publishedAt": "2026-12-14T15:23:19.000Z",
+   "firstSeenAt": "2026-12-15T13:52:31.200Z"
+  },
+  {
+   "id": "1sh77k7-3r",
+   "title": "UAE's etisalat takes 25% stake in Iraqi firm to broaden investment portfolio",
+   "summary": "UAE telecoms group etisalat has signed an agreement to acquire a 25 per cent stake in Iraqi telecoms iQ Group at a pre-funding valuation of $300 million as it looks to expand its regional portfolio of investments.",
+   "url": "https://www.thenationalnews.com/future/technology/2026/12/14/uaes-etisalat-takes-25-stake-in-iraqi-firm-to-broaden-investment-portfolio/",
+   "source": "The National",
+   "category": "technology",
+   "publishedAt": "2026-12-14T13:08:54.000Z",
+   "firstSeenAt": "2026-12-15T13:52:31.200Z"
+  },
+  {
+   "id": "198sog2-3i",
+   "title": "Air taxis fly high in final phase of testing before public launch in Dubai",
+   "summary": "Operators of a commercial air taxi service set to launch in Dubai insist the latest aerial routes will become more than a tourist attraction and will fit seamlessly into the city’s urban mobility network.",
+   "url": "https://www.thenationalnews.com/news/uae/2026/12/14/air-taxis-fly-high-in-final-phase-of-testing-before-public-launch-in-dubai/",
+   "source": "The National",
+   "category": "infrastructure",
+   "publishedAt": "2026-12-14T12:59:21.000Z",
+   "firstSeenAt": "2026-12-15T13:52:31.200Z"
+  },
+  {
+   "id": "1ao2aq0-3r",
+   "title": "Abu Dhabi aims to launch commercial space flights under Virgin Galactic partnership",
+   "summary": "Abu Dhabi is preparing to take tourism to new heights as it explores ambitious plans to launch commercial space flights in the emirate. Abu Dhabi Investment Office (ADIO) has joined forces with Virgin Galactic to study the prospect of establishing a major space hub in Al Dhafra.",
+   "url": "https://www.thenationalnews.com/news/uae/2026/12/14/abu-dhabi-aims-to-launch-commercial-space-flights-under-virgin-galactic-partnership/",
+   "source": "The National",
+   "category": "technology",
+   "publishedAt": "2026-12-14T12:48:37.000Z",
+   "firstSeenAt": "2026-12-15T13:52:31.200Z"
+  },
+  {
+   "id": "1w2nezt-3v",
+   "title": "Aldar unveils Dh30bn Dubai megaproject with nearly 12,000 homes and Metro links",
+   "summary": "Abu Dhabi developer Aldar on Monday unveiled its largest property development yet in Dubai, a project worth more than Dh30 billion ($8.2 billion) that aims to change how residents live, work and spend their free time.",
+   "url": "https://www.thenationalnews.com/business/property/2026/12/14/aldar-unveils-dh30bn-dubai-megaproject-with-nearly-12000-homes-and-metro-links/",
+   "source": "The National",
+   "category": "real-estate",
+   "publishedAt": "2026-12-14T12:25:07.000Z",
+   "firstSeenAt": "2026-12-15T13:52:31.200Z"
+  },
+  {
+   "id": "jcbufs-41",
+   "title": "US health centre named in honour of Sheikha Fatima opens to boost infectious disease research",
+   "summary": "A major US health research centre set to investigate links between infectious diseases and cancer has opened its doors after key funding from the UAE.",
+   "url": "https://www.thenationalnews.com/news/uae/2026/12/14/us-health-centre-named-in-honour-of-sheikha-fatima-opens-to-boost-infectious-disease-research/",
+   "source": "The National",
+   "category": "health",
+   "publishedAt": "2026-12-14T10:38:36.000Z",
+   "firstSeenAt": "2026-12-15T13:52:31.200Z"
+  },
+  {
+   "id": "k2hhky-3l",
+   "title": "Where to shop for unique last-minute Christmas gifts in the UAE",
+   "summary": "If you love giving gifts but also enjoy seeking out something a bit different to give to your loved ones, the UAE is home to an array of stores where you can find the perfect present.",
+   "url": "https://www.thenationalnews.com/lifestyle/things-to-do/2026/12/14/where-to-shop-for-unique-last-minute-christmas-gifts-in-the-uae/",
+   "source": "The National",
+   "category": "tourism",
+   "publishedAt": "2026-12-14T10:18:23.000Z",
+   "firstSeenAt": "2026-12-15T13:52:31.200Z"
+  },
+  {
+   "id": "1rx2fxy-33",
+   "title": "Sheikh Hamdan shares video of air taxi test flight in Dubai",
+   "summary": "Sheikh Hamdan bin Mohammed , Crown Prince of Dubai, Deputy Prime Minister and Minister of Defence, has posted a video of an air taxi test flight in Dubai.",
+   "url": "https://www.thenationalnews.com/news/uae/2026/12/14/sheikh-hamdan-shares-video-of-air-taxi-test-flight-in-dubai/",
+   "source": "The National",
+   "category": "infrastructure",
+   "publishedAt": "2026-12-14T10:00:18.000Z",
+   "firstSeenAt": "2026-12-15T13:52:31.200Z"
+  },
+  {
+   "id": "8bajfb-40",
+   "title": "Liwa Festival 2027: Ultimate guide to tickets, things to do and how to get there",
+   "summary": "Liwa International Festival has returned for its 25th season in Abu Dhabi's Al Dhafra region – and this year, visitors can swap the long drive to the desert for a train journey. Etihad Rail is operating a dedicated passenger service to Liwa throughout the festival, with eight daily journeys between Abu Dhabi and Liwa.",
+   "url": "https://www.thenationalnews.com/lifestyle/things-to-do/2026/12/14/liwa-festival-2027-ultimate-guide-to-tickets-things-to-do-and-how-to-get-there/",
+   "source": "The National",
+   "category": "tourism",
+   "publishedAt": "2026-12-14T03:51:52.000Z",
+   "firstSeenAt": "2026-12-15T13:52:31.200Z"
+  },
+  {
+   "id": "1fals2g-3g",
+   "title": "Dubai approves its largest budget with spending of Dh403.5bn",
+   "summary": "Dubai has approved its “largest” budget cycle, with spending for the 2027-2029 three-year cycle at Dh403.49 billion ($109.8 billion).",
+   "url": "https://www.thenationalnews.com/business/economy/2026/12/13/dubai-approves-its-largest-ever-budget-with-spending-of-dh4035bn/",
+   "source": "The National",
+   "category": "economy",
+   "publishedAt": "2026-12-13T09:26:34.000Z",
+   "firstSeenAt": "2026-12-15T13:52:31.200Z"
+  },
+  {
+   "id": "dkeuxv-31",
+   "title": "Wait or send? UAE expats eye rupee INR, PHP and PKR movements",
+   "summary": "Continued declines in Asian currencies are helping UAE expats make their money go further on remittances. The Indian rupee, Philippine peso and Pakistani rupee are all lingering near lows not seen in years.",
+   "url": "https://gulfnews.com/business/markets/wait-or-send-uae-expats-eye-rupee-inr-php-and-pkr-movements-1.500751826",
+   "source": "Gulf News",
+   "category": "economy",
+   "publishedAt": "2026-11-18T08:38:46.000Z",
+   "firstSeenAt": "2026-12-16T06:59:41.118Z"
+  },
+  {
+   "id": "lu6qhd-33",
+   "title": "Dirham gains on rupee, peso weakness: Should expats remit now?",
+   "summary": "Asian currencies keep sliding, and UAE expats are cashing in. Every dirham now buys more rupees, pesos and Pakistani rupees back home. All three currencies sit near multi-year lows. While the Indian rupee has shown strength in the past couple of days, it has opened lower against the dollar on December 17.",
+   "url": "https://gulfnews.com/business/markets/dirham-gains-on-rupee-peso-weakness-should-expats-remit-now-2-1.500751826",
+   "source": "Gulf News",
+   "category": "economy",
+   "publishedAt": "2026-11-18T08:38:46.000Z",
+   "firstSeenAt": "2026-12-17T08:31:28.536Z"
+  }
+ ]
+}
